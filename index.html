@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tradiciones de México: Colores, Sabores e Historia 🇲🇽</title>
+    <style>
+
+        body {
+            font-family: 'Georgia', serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f7f7f7;
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #6A1B9A; 
+            color: white;
+            padding: 30px 0;
+            text-align: center;
+            border-bottom: 8px solid #FF9800; 
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.8em;
+            text-shadow: 2px 2px #E91E63; 
+        }
+        .container {
+            width: 85%;
+            margin: 30px auto;
+            padding: 30px;
+            background-color: white;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+        }
+        h2 {
+            color: #E91E63; 
+            border-bottom: 3px solid #FFC107; 
+            padding-bottom: 12px;
+            margin-top: 40px;
+        }
+        h3 {
+            color: #4CAF50; 
+            margin-top: 25px;
+        }
+        .intro p {
+            font-size: 1.2em;
+            text-align: center;
+            font-style: italic;
+        }
+        .image-placeholder {
+            text-align: center;
+            margin: 20px 0;
+            padding: 15px;
+            background-color: #fff0d4; 
+            border: 1px dashed #FF9800;
+        }
+        .table-container {
+            overflow-x: auto;
+            margin-top: 15px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #FFEB3B; 
+            color: #333;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Tradiciones de México</h1>
+        <p>Un viaje por las costumbres más auténticas de la cultura mexicana.</p>
+    </header>
+
+    <div class="container">
+
+        <section id="inicio" class="intro">
+            <h2> El Corazón de México</h2>
+            <p>Descubre la riqueza cultural de México a través de sus fiestas, rituales y costumbres más emblemáticas. Te invitamos a explorar el alma de una nación que celebra la vida incluso en la muerte.</p>
+            
+            <div class="image-placeholder">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYi29cA5wvUQAEx4OvqzX050p3pHF572sGRw&s">
+                <p style="font-size: 0.9em; margin-top: 5px;">Colores, música y sabor: así es el corazón de México.</p>
+            </div>
+            <ul>
+                <li><a href="#diademuertos">Día de Muertos</a> (La celebración cumbre)</li>
+                <li><a href="#catrina">La Catrina</a> (Símbolo de la Muerte)</li>
+                <li><a href="#otrasfiestas">Otras Celebraciones Emblemáticas</a></li>
+                <li><a href="#gastronomia">Gastronomía y Usos Cotidianos</a></li>
+            </ul>
+        </section>
+
+        <section id="diademuertos">
+            <h2> I. El Día de Muertos y La Catrina</h2>
+
+            <h3>A. Día de Muertos: Origen y Significado (1 y 2 de noviembre)</h3>
+            <p>El Día de Muertos es, ante todo, una celebración de la vida y la memoria de los seres queridos que ya partieron.</p>
+            
+            <h4>La Ofrenda o Altar de Muertos</h4>
+            <p>La ofrenda es el elemento más sagrado, un banquete y una guía para recibir el espíritu del difunto.</p>
+
+            <div class="image-placeholder">
+                <img src="https://offloadmedia.feverup.com/cdmxsecreta.com/wp-content/uploads/2025/09/18170109/ofrenda-1024x683.jpg">
+                <p style="font-size: 0.9em; margin-top: 5px;">Un altar lleno de color y cariño para guiar a los difuntos a casa.</p>
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Elemento Clave</th>
+                            <th>Simbolismo y Función</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Flor de Cempasúchil</td>
+                            <td>Su color y aroma sirven para **guiar el alma** del cementerio a la casa.</td>
+                        </tr>
+                        <tr>
+                            <td>Velas e Incienso/Copal</td>
+                            <td>La flama representa la luz y el incienso purifica el ambiente y ahuyenta malos espíritus.</td>
+                        </tr>
+                        <tr>
+                            <td>Pan de Muerto</td>
+                            <td>El ofrecimiento fraternal. Su forma redonda simboliza el ciclo de la vida y la muerte.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3 id="catrina">B. Origen de La Catrina: Elegancia, Sátira y Símbolo</h3>
+            <p>La figura de la Catrina es el ícono indiscutible, aunque su origen fue la crítica social.</p>
+            
+            <div class="image-placeholder">
+                <img src="data:image/jpeg;base64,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">
+                <p style="font-size: 0.9em; margin-top: 5px;">*La Catrina, de la sátira política a símbolo nacional.*</p>
+            </div>
+            
+            <ul>
+                <li>El Creador: José Guadalupe Posada la popularizó como la "calavera garbancera", satirizando a la clase alta.</li>
+                <li>El Bautizo: Diego Rivera la nombró "La Catrina" en su mural Sueño de una tarde dominical, dándole el mensaje: "La muerte es democrática."</li>
+            </ul>
+            
+            <h3>C. Adiciones Breves</h3>
+            <h4>Pan de Muerto y El Mictlán</h4>
+            <div class="image-placeholder" style="background-color: #ffe0b2;">
+                <img src="https://assets.tmecosys.com/image/upload/t_web_rdp_recipe_584x480/img/recipe/ras/Assets/46d64ac77a6407b90f4cb42293fd7022/Derivates/27a26e9915100ee4306da764ee68d3286fbae030.jpg">
+                <p style="font-size: 0.9em; margin-top: 5px;">El Pan de Muerto: dulce ofrenda para el viajero.</p>
+            </div>
+            <ul>
+                <li>El Pan de Muerto: Pan dulce adornado con formas de huesos. Su aroma a azahar se dice que atrae a los espíritus.</li>
+                <li>El Mictlán: El inframundo mexica. Las almas debían superar **nueve niveles** o regiones, guiadas por un perro xoloitzcuintle.</li>
+            </ul>
+        </section>
+
+        <section id="otrasfiestas">
+            <h2>🎉 II. Otras Celebraciones Emblemáticas</h2>
+            
+            <h3>Día de la Independencia (15 y 16 de septiembre)</h3>
+            <p>La fiesta nacional con el acto central del "Grito de Dolores" la noche del 15, seguido de desfiles cívicos y fuegos artificiales.</p>
+
+            <div class="image-placeholder">
+                <img src="https://www.jornada.com.mx/ndjsimg/images/jornada/jornadaimg/cdmx-instala-ofrenda-monumental-de-dia-de-muertos-en-el-zocalo-5240/cdmx-instala-ofrenda-monumental-de-dia-de-muertos-en-el-zocalo-5240html-pancho-2jpeg-6784html-9a7fd9e2-c9cd-4cec-912e-5418946f2bf0.jpeg">
+                <p style="font-size: 0.9em; margin-top: 5px;">El Zócalo se ilumina en la noche del 15 de septiembre.</p>
+            </div>
+
+            <h3>La Guelaguetza (Oaxaca)</h3>
+            <p>El encuentro donde las diversas etnias de Oaxaca comparten sus danzas, música y vestuarios en un acto de hermandad.</p>
+
+            <h3>Día de la Virgen de Guadalupe (12 de diciembre)</h3>
+            <p>Celebración religiosa central. Millones de peregrinos visitan la Basílica de Guadalupe en CDMX.</p>
+        </section>
+
+        <section id="gastronomia">
+            <h2>🌶️ III. Tradiciones Culinarias y Usos Cotidianos</h2>
+            
+            <h3>Gastronomía Mexicana</h3>
+            <p>Patrimonio de la Humanidad. Se basa en el maíz, chile y frijol. Platos esenciales: El Mole, los Tamales y los Tacos.</p>
+            
+            <div class="image-placeholder" style="background-color: #e8f5e9;">
+                <img src="https://www.recetasnestle.com.mx/sites/default/files/2023-09/platos-ingredientes-comida-mexicana_0.jpg">
+                <p style="font-size: 0.9em; margin-top: 5px;">*La gastronomía, un arte que se comparte en la mesa.</p>
+            </div>
+            
+            <h3>El Mariachi y la Hospitalidad</h3>
+            <ul>
+                <li>El Mariachi: Género musical, estandarte cultural, que acompaña fiestas, bodas y serenatas.</li>
+               <li>Hospitalidad: El espíritu mexicano de acoger al visitante con comida y bebida; y la costumbre de usar la palabra "Mande" en señal de respeto.</li>
+            </ul>
+        </section>
+
+    </div>
+</body>
+</html>
